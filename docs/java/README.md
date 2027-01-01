@@ -5,16 +5,16 @@ guardrail is available as a modular core, with [Maven](https://github.com/guardr
 
 | module  | version  | depends on |
 |-----|-----|-----|
-| guardrail-core | [![guardrail-core](https://maven-badges.herokuapp.com/maven-central/dev.guardrail/guardrail-core_2.12/badge.svg)](https://search.maven.org/search?q=g:dev.guardrail%20a:guardrail-core_2.12) |  |
-| guardrail-java-support | [![guardrail-java-support](https://maven-badges.herokuapp.com/maven-central/dev.guardrail/guardrail-java-support_2.12/badge.svg)](https://search.maven.org/search?q=g:dev.guardrail%20a:guardrail-java-support_2.12) | core |
-| guardrail-java-async-http | [![guardrail-java-async-http](https://maven-badges.herokuapp.com/maven-central/dev.guardrail/guardrail-java-async-http_2.12/badge.svg)](https://search.maven.org/search?q=g:dev.guardrail%20a:guardrail-java-async-http_2.12) | java-support |
-| guardrail-java-dropwizard | [![guardrail-java-dropwizard](https://maven-badges.herokuapp.com/maven-central/dev.guardrail/guardrail-java-dropwizard_2.12/badge.svg)](https://search.maven.org/search?q=g:dev.guardrail%20a:guardrail-java-dropwizard_2.12) | java-support, java-async-http |
-| guardrail-java-spring-mvc | [![guardrail-java-spring-mvc](https://maven-badges.herokuapp.com/maven-central/dev.guardrail/guardrail-java-spring-mvc_2.12/badge.svg)](https://search.maven.org/search?q=g:dev.guardrail%20a:guardrail-java-spring-mvc_2.12) | java-support |
-| guardrail-cli | [![guardrail-cli](https://maven-badges.herokuapp.com/maven-central/dev.guardrail/guardrail-cli_2.12/badge.svg)](https://search.maven.org/search?q=g:dev.guardrail%20a:guardrail-cli_2.12) | guardrail-core |
+| guardrail-core | [![guardrail-core](https://img.shields.io/maven-central/v/dev.guardrail/guardrail-core_2.12)](https://search.maven.org/search?q=g:dev.guardrail%20a:guardrail-core_2.12) |  |
+| guardrail-java-support | [![guardrail-java-support](https://img.shields.io/maven-central/v/dev.guardrail/guardrail-java-support_2.12)](https://search.maven.org/search?q=g:dev.guardrail%20a:guardrail-java-support_2.12) | core |
+| guardrail-java-async-http | [![guardrail-java-async-http](https://img.shields.io/maven-central/v/dev.guardrail/guardrail-java-async-http_2.12)](https://search.maven.org/search?q=g:dev.guardrail%20a:guardrail-java-async-http_2.12) | java-support |
+| guardrail-java-dropwizard | [![guardrail-java-dropwizard](https://img.shields.io/maven-central/v/dev.guardrail/guardrail-java-dropwizard_2.12)](https://search.maven.org/search?q=g:dev.guardrail%20a:guardrail-java-dropwizard_2.12) | java-support, java-async-http |
+| guardrail-java-spring-mvc | [![guardrail-java-spring-mvc](https://img.shields.io/maven-central/v/dev.guardrail/guardrail-java-spring-mvc_2.12)](https://search.maven.org/search?q=g:dev.guardrail%20a:guardrail-java-spring-mvc_2.12) | java-support |
+| guardrail-cli | [![guardrail-cli](https://img.shields.io/maven-central/v/dev.guardrail/guardrail-cli_2.12)](https://search.maven.org/search?q=g:dev.guardrail%20a:guardrail-cli_2.12) | guardrail-core |
 
 ### Example Maven configuration
 
-Latest [`guardrail-maven-plugin`](https://github.com/guardrail-dev/guardrail-maven-plugin) version [![guardrail-maven-plugin](https://maven-badges.herokuapp.com/maven-central/dev.guardrail/guardrail-maven-plugin/badge.svg)](https://search.maven.org/search?q=g:dev.guardrail%20a:guardrail-maven-plugin) ([Other releases](https://github.com/guardrail-dev/guardrail-maven-plugin/releases))
+Latest [`guardrail-maven-plugin`](https://github.com/guardrail-dev/guardrail-maven-plugin) version [![guardrail-maven-plugin](https://img.shields.io/maven-central/v/dev.guardrail/guardrail-maven-plugin)](https://search.maven.org/search?q=g:dev.guardrail%20a:guardrail-maven-plugin) ([Other releases](https://github.com/guardrail-dev/guardrail-maven-plugin/releases))
 
 guardrail for Dropwizard is generally set up using the maven plugin. This will generate your server or client at build time.
 The following is an example invocation in a `pom.xml` file:

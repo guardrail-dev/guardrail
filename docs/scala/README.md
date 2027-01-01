@@ -8,15 +8,15 @@ guardrail is available as a modular core, with both [sbt](https://github.com/gua
 
 | module  | version  | depends on |
 |-----|-----|-----|
-| guardrail-scala-support | [![guardrail-scala-support](https://maven-badges.herokuapp.com/maven-central/dev.guardrail/guardrail-scala-support_2.12/badge.svg)](https://search.maven.org/search?q=g:dev.guardrail%20a:guardrail-scala-support_2.12) | core |
-| guardrail-scala-akka-http | [![guardrail-scala-akka-http](https://maven-badges.herokuapp.com/maven-central/dev.guardrail/guardrail-scala-akka-http_2.12/badge.svg)](https://search.maven.org/search?q=g:dev.guardrail%20a:guardrail-scala-akka-http_2.12) | scala-support |
-| guardrail-scala-dropwizard | [![guardrail-scala-dropwizard](https://maven-badges.herokuapp.com/maven-central/dev.guardrail/guardrail-scala-dropwizard_2.12/badge.svg)](https://search.maven.org/search?q=g:dev.guardrail%20a:guardrail-scala-dropwizard_2.12) | scala-support |
-| guardrail-scala-http4s | [![guardrail-scala-http4s](https://maven-badges.herokuapp.com/maven-central/dev.guardrail/guardrail-scala-http4s_2.12/badge.svg)](https://search.maven.org/search?q=g:dev.guardrail%20a:guardrail-scala-http4s_2.12) | scala-support |
-| guardrail-cli | [![guardrail-cli](https://maven-badges.herokuapp.com/maven-central/dev.guardrail/guardrail-cli_2.12/badge.svg)](https://search.maven.org/search?q=g:dev.guardrail%20a:guardrail-cli_2.12) | guardrail-core |
+| guardrail-scala-support | [![guardrail-scala-support](https://img.shields.io/maven-central/v/dev.guardrail/guardrail-scala-support_2.12)](https://search.maven.org/search?q=g:dev.guardrail%20a:guardrail-scala-support_2.12) | core |
+| guardrail-scala-akka-http | [![guardrail-scala-akka-http](https://img.shields.io/maven-central/v/dev.guardrail/guardrail-scala-akka-http_2.12)](https://search.maven.org/search?q=g:dev.guardrail%20a:guardrail-scala-akka-http_2.12) | scala-support |
+| guardrail-scala-dropwizard | [![guardrail-scala-dropwizard](https://img.shields.io/maven-central/v/dev.guardrail/guardrail-scala-dropwizard_2.12)](https://search.maven.org/search?q=g:dev.guardrail%20a:guardrail-scala-dropwizard_2.12) | scala-support |
+| guardrail-scala-http4s | [![guardrail-scala-http4s](https://img.shields.io/maven-central/v/dev.guardrail/guardrail-scala-http4s_2.12)](https://search.maven.org/search?q=g:dev.guardrail%20a:guardrail-scala-http4s_2.12) | scala-support |
+| guardrail-cli | [![guardrail-cli](https://img.shields.io/maven-central/v/dev.guardrail/guardrail-cli_2.12)](https://search.maven.org/search?q=g:dev.guardrail%20a:guardrail-cli_2.12) | guardrail-core |
 
 ### Example SBT configuration
 
-Latest [`sbt-guardrail`](https://github.com/guardrail-dev/sbt-guardrail) version [![sbt-guardrail](https://maven-badges.herokuapp.com/maven-central/dev.guardrail/sbt-guardrail/badge.svg)](https://search.maven.org/search?q=g:dev.guardrail%20a:sbt-guardrail) ([Other releases](https://github.com/guardrail-dev/sbt-guardrail/releases))
+Latest [`sbt-guardrail`](https://github.com/guardrail-dev/sbt-guardrail) version [![sbt-guardrail](https://img.shields.io/maven-central/v/dev.guardrail/sbt-guardrail_2.12_1.0)](https://search.maven.org/search?q=g:dev.guardrail%20a:sbt-guardrail) ([Other releases](https://github.com/guardrail-dev/sbt-guardrail/releases))
 
 Put the following in `project/guardrail.sbt`:
 
